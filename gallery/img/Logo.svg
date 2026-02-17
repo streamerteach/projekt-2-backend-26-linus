@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="18.387508mm"
+   height="18.387508mm"
+   viewBox="0 0 18.387508 18.387509"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (ebf0e94, 2025-05-08)"
+   sodipodi:docname="Logo.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#111111"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="2.9405047"
+     inkscape:cx="4.5910486"
+     inkscape:cy="-8.331903"
+     inkscape:window-width="1266"
+     inkscape:window-height="1211"
+     inkscape:window-x="11"
+     inkscape:window-y="97"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1"
+     showgrid="false">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="18.387508"
+       height="18.387508"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="powerclip"
+       message=""
+       id="path-effect16"
+       is_visible="true"
+       lpeversion="1"
+       inverse="true"
+       flatten="false"
+       hide_clip="false" />
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath16">
+      <circle
+         style="display:none;fill:#55d400;stroke-width:0.624324"
+         id="circle16"
+         r="8.6313972"
+         cy="38.66666"
+         cx="86.817978"
+         d="m 95.449375,38.66666 a 8.6313972,8.6313972 0 0 1 -8.631397,8.631398 8.6313972,8.6313972 0 0 1 -8.631397,-8.631398 8.6313972,8.6313972 0 0 1 8.631397,-8.631397 8.6313972,8.6313972 0 0 1 8.631397,8.631397 z" />
+      <path
+         id="lpe_path-effect16"
+         style="display:inline;fill:#55d400;stroke-width:0.624324"
+         class="powerclip"
+         d="M 72.624212,24.472895 H 101.01174 V 52.860426 H 72.624212 Z M 95.449375,38.66666 a 8.6313972,8.6313972 0 0 0 -8.631397,-8.631397 8.6313972,8.6313972 0 0 0 -8.631397,8.631397 8.6313972,8.6313972 0 0 0 8.631397,8.631398 8.6313972,8.6313972 0 0 0 8.631397,-8.631398 z" />
+    </clipPath>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-77.624215,-29.472893)">
+    <path
+       style="display:inline;fill:#000000;stroke-width:0.665001"
+       id="path15"
+       clip-path="url(#clipPath16)"
+       inkscape:path-effect="#path-effect16"
+       sodipodi:type="arc"
+       sodipodi:cx="86.817978"
+       sodipodi:cy="38.66666"
+       sodipodi:rx="9.1937656"
+       sodipodi:ry="9.1937656"
+       d="m 96.011744,38.66666 a 9.1937656,9.1937656 0 0 1 -9.193766,9.193766 9.1937656,9.1937656 0 0 1 -9.193766,-9.193766 9.1937656,9.1937656 0 0 1 9.193766,-9.193765 9.1937656,9.1937656 0 0 1 9.193766,9.193765 z" />
+    <ellipse
+       style="fill:#000000;stroke-width:0.779871"
+       id="path16-1"
+       cx="-108.79279"
+       cy="148.75331"
+       rx="8.3717909"
+       ry="1.0026823"
+       transform="matrix(-0.32689858,0.94505943,0.32689858,0.94505943,0,0)" />
+    <ellipse
+       style="fill:#000000;stroke-width:0.779871"
+       id="path16-1-2"
+       cx="156.96011"
+       cy="-117.00783"
+       rx="8.3717909"
+       ry="1.0026823"
+       transform="matrix(0.32689858,0.94505943,-0.32689858,0.94505943,0,0)" />
+    <ellipse
+       style="fill:#000000;stroke-width:0.794144"
+       id="path16-1-23"
+       cx="50.946499"
+       cy="52.189186"
+       rx="8.8463354"
+       ry="0.98394644"
+       transform="matrix(0.99999084,-0.00428086,0.68811951,0.72559737,0,0)" />
+  </g>
+</svg>

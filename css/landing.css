@@ -1,0 +1,43 @@
+#splash-body{
+    padding: 0;
+}
+#Banner{
+    background-color: var(--green);
+    width: 600px;
+    border-radius: 30px;
+    padding: 20px;
+    margin: 40px auto;
+    text-align: center;
+
+    display: flex;
+    justify-content: left;
+}
+
+#Banner img{
+    margin-right: 2.5%;
+}
+
+#Banner text{
+    font-family: "Corinthia", cursive;
+    font-weight: 700;
+}
+
+
+#landContainer{
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#land{
+    background-color: var(--blue);
+    width: 400px;
+    border-radius: 30px;
+    padding: 20px;
+
+    text-align: center;
+}
